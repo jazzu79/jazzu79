@@ -5,7 +5,7 @@
 | Project | Description | Platform | Releases |
 | --- | --- | --- | --- |
 | [**acap_weather**](https://github.com/jazzu79/acap_weather) | Live weather video overlay for AXIS network cameras powered by Open-Meteo, `axoverlay`, and Cairo, with a multilingual (EN/PL/DE) web configuration UI. | AXIS OS 11.0–13.x (`aarch64`) | [Latest Release](https://github.com/jazzu79/acap_weather/releases/latest) |
-| [**acap_weather_old**](https://github.com/jazzu79/acap_weather_old) | Live weather text overlay (`Image.I*.Text`) for legacy MIPS32 / ARTPEC-5 AXIS cameras powered by Open-Meteo with zero external runtime dependencies and a web configuration UI. | Firmware 6.50 (`mipsisa32r2el`) | [Latest Release](https://github.com/jazzu79/acap_weather_old/releases/latest) |
+| [**acap_weather_old**](https://github.com/jazzu79/acap_weather_old) | Live weather text overlay (`Image.I*.Text`) for legacy MIPS32 / ARTPEC-5 AXIS cameras powered by Open-Meteo with zero external runtime dependencies and a multilingual (EN/PL/DE) web configuration UI. | Firmware 6.50 (`mipsisa32r2el`) | [Latest Release](https://github.com/jazzu79/acap_weather_old/releases/latest) |
 
 ## ESP32 Projects
 
