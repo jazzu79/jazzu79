@@ -10,4 +10,4 @@
 
 | Project | Description | Platform | Releases |
 | --- | --- | --- | --- |
-| _Coming soon_ | — | ESP32 | — |
+| [**PulsoksymetrF380 Home Assistant**](https://github.com/jazzu79/PulsoksymetrF380-Home-Assistant) | BLE-to-Wi-Fi bridge reading SpO2, pulse rate, and perfusion index from an F380 pulse oximeter (`FEE0`/`FEE1`) into Home Assistant via ESPHome Builder, including a 3D-printable enclosure (`.3mf`/`.step`). | ESP32-C3 Super Mini (`ESPHome` / `esp-idf`) | [Latest Release](https://github.com/jazzu79/PulsoksymetrF380-Home-Assistant/releases/latest) |
